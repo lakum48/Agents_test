@@ -1,0 +1,8 @@
+# Runtime
+fastapi>=0.138,<1
+pydantic>=2.13,<3
+uvicorn[standard]>=0.49,<1
+
+# Tests / local verification
+httpx2>=2.4,<3
+pytest>=9,<10
